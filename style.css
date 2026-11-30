@@ -15,6 +15,7 @@
   --starlight: #E8F1FF;
   --silver: #B8C7DB;
   --accent: #339AF0;
+  --accent-deep: #1C76CC; /* button fill: white label 4.65:1 */
   --sky: #1C2A3D;
   --sky-deep: #0E1520;
   --night: #141B26;
@@ -106,15 +107,16 @@ h1, h2, h3 { color: var(--starlight); font-weight: 600; line-height: 1.15; margi
   display: inline-block;
   padding: 12px 24px;
   border-radius: 999px;
-  background: var(--accent);
+  background: var(--accent-deep);
   color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16);
   font-weight: 600;
   font-size: 18px;
   text-decoration: none;
   transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
 }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(51, 154, 240, .35); }
-.btn.ghost { background: transparent; color: var(--starlight); border: 1.5px solid var(--silver); }
+.btn:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 8px 24px rgba(51, 154, 240, .45); }
+.btn.ghost { background: transparent; color: var(--starlight); border: 1.5px solid var(--silver); box-shadow: none; }
 .btn.ghost:hover { border-color: var(--starlight); box-shadow: none; }
 .btn:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
@@ -221,7 +223,7 @@ h1, h2, h3 { color: var(--starlight); font-weight: 600; line-height: 1.15; margi
   text-align: center;
 }
 
-.btn.copied { background: #2f9e6e; }
+.btn.copied { background: #237a52; } /* white label 5.3:1 */
 .btn.copied:hover { box-shadow: 0 8px 24px rgba(47, 158, 110, .35); }
 
 /* Footer legal links */
