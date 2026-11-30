@@ -1,0 +1,17 @@
+{
+  "name": "Sundown Laundromat",
+  "status": "In development",
+  "image": "assets/games/sundown/main_capsule_1232x706.png",
+  "imageAlt": "The Sundown Laundromat shopfront at sunset: a red roof, a glowing blue sign and an open door",
+  "description": [
+    "Run a little neighbourhood laundromat from the first morning wash to the last late-night spin. Serve customers, keep the machines humming, grow your shop, and watch the street change as the sun goes down."
+  ],
+  "facts": [
+    { "label": "Genre", "value": "Management sim" },
+    { "label": "Platforms", "value": "PC (Windows, macOS)" },
+    { "label": "Release", "value": "TBA" }
+  ],
+  "buttons": [
+    { "text": "Wishlist on Steam (soon)", "link": "#contact" }
+  ]
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solo Star Games: an independent game studio</title>
+  <meta name="description" content="Solo Star Games is a one-person indie game studio making cozy, handcrafted games. Now working on Sundown Laundromat.">
+  <meta name="theme-color" content="#0E1520">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Solo Star Games">
+  <meta property="og:description" content="A one-person indie game studio making cozy, handcrafted games.">
+  <meta property="og:image" content="assets/games/sundown/header_capsule_920x430.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/SoloStarGames_Logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/SoloStarGames_Icon_32.png">
+  <link rel="apple-touch-icon" href="assets/SoloStarGames_Avatar_512.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <!-- The texts on this page live in the content/ folder. Edit those files, not this one. -->
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Solo Star Games, home">
+      <img src="assets/SoloStarGames_Logo.svg" alt="" width="36" height="36">
+      <span><b>Solo Star</b> Games</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#games" data-text="site.nav.games"></a>
+      <a href="#about" data-text="site.nav.about"></a>
+      <a href="#contact" data-text="site.nav.contact"></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-mark" src="assets/SoloStarGames_Logo_Glow_1024.png" alt="Solo Star Games logo: a single bright star in a night-sky disc" width="260" height="260">
+      <h1><span class="star">Solo Star</span> <span class="games">Games</span></h1>
+      <p class="tagline" data-text="hero.tagline"></p>
+      <a class="btn" href="#games" data-text="hero.button"></a>
+    </section>
+
+    <section id="games" class="section">
+      <p class="label" data-text="games.label"></p>
+      <h2 data-text="games.title"></h2>
+      <div id="game-list"></div>
+    </section>
+
+    <section id="about" class="section about">
+      <p class="label" data-text="about.label"></p>
+      <h2 data-text="about.title"></h2>
+      <div id="about-text"></div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="label" data-text="contact.label"></p>
+      <h2 data-text="contact.title"></h2>
+      <p data-text="contact.text"></p>
+      <a class="btn" id="contact-email"></a>
+      <ul class="socials" id="socials"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/SoloStarGames_Icon_32.png" alt="" width="24" height="24">
+    <span>&copy; <span id="year">2026</span> <span data-text="site.footer"></span></span>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+  </footer>
+
+  <script src="content.js" defer></script>
+  <script src="sky.js" defer></script>
+</body>
+</html>

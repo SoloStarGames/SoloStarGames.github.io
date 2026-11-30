@@ -1,0 +1,10 @@
+{
+  "label": "Contact",
+  "title": "Say hello",
+  "text": "Want to talk games? Get in touch.",
+  "email": "contact@solostargames.com",
+  "copied": "Email address copied",
+  "socials": [
+    { "name": "Steam", "link": "#" }
+  ]
+}
