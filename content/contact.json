@@ -5,6 +5,11 @@
   "email": "contact@solostargames.com",
   "copied": "Email address copied",
   "socials": [
-    { "name": "Steam", "link": "#" }
+    { "name": "Steam", "link": "#" },
+    { "name": "Bluesky", "link": "https://bsky.app/profile/solostargames.bsky.social" },
+    { "name": "YouTube", "link": "https://www.youtube.com/@solostargames" },
+    { "name": "TikTok", "link": "https://www.tiktok.com/@solo.star.games5" },
+    { "name": "Instagram", "link": "https://www.instagram.com/solostargames/" },
+    { "name": "X", "link": "https://x.com/solostargames" }
   ]
 }

@@ -186,9 +186,18 @@ h1, h2, h3 { color: var(--starlight); font-weight: 600; line-height: 1.15; margi
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 8px; /* + 8px side padding on each link = 24px between the words (DESIGN 8.7) */
 }
-.socials a { color: var(--silver); text-decoration: none; }
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 8px;
+  color: var(--silver);
+  text-decoration: none;
+}
 .socials a:hover { color: var(--starlight); }
 
 /* Footer */

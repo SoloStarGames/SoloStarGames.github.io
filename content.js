@@ -128,9 +128,12 @@
 
     var socials = document.getElementById("socials");
     (c.contact.socials || []).forEach(function (s) {
+      // No live page yet (empty link or "#"): keep it in the data, but don't show a dead link.
+      if (!s.link || s.link === "#") return;
       var li = el("li");
       var a = el("a", null, s.name);
-      a.href = s.link || "#";
+      a.href = s.link;
+      a.rel = "me";
       li.appendChild(a);
       socials.appendChild(li);
     });
